@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workspace\\webbanhang_api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\data\\webdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\data\\webdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\webbanhang_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\webbanhang_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\models\\billdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\models\\billdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\models\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\models\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|d:\\workspace\\webbanhang_api\\webbanhang_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7D35C2D2-0355-4A0D-92BE-94B16BB325FE}|webbanhang_api\\webbanhang_api.csproj|solutionrelative:webbanhang_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Models\\Category.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\Category.cs",
+              "RelativeToolTip": "webbanhang_api\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T03:16:21.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "webbanhang_api\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:16:11.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "webbanhang_api\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:16:05.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "webbanhang_api.http",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\webbanhang_api.http",
+              "RelativeDocumentMoniker": "webbanhang_api\\webbanhang_api.http",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\webbanhang_api.http",
+              "RelativeToolTip": "webbanhang_api\\webbanhang_api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-29T13:05:43.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Models\\User.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\User.cs",
+              "RelativeToolTip": "webbanhang_api\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:43:16.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Models\\Product.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\Product.cs",
+              "RelativeToolTip": "webbanhang_api\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:43:11.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BillDetail.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\BillDetail.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Models\\BillDetail.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\BillDetail.cs",
+              "RelativeToolTip": "webbanhang_api\\Models\\BillDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:42:38.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Bill.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\Bill.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Models\\Bill.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Models\\Bill.cs",
+              "RelativeToolTip": "webbanhang_api\\Models\\Bill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:42:36.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebDbContext.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Data\\WebDbContext.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Data\\WebDbContext.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Data\\WebDbContext.cs",
+              "RelativeToolTip": "webbanhang_api\\Data\\WebDbContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwCIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:42:27.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Program.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Program.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Program.cs",
+              "RelativeToolTip": "webbanhang_api\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:40:04.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\WeatherForecast.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\WeatherForecast.cs",
+              "RelativeToolTip": "webbanhang_api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:09:00.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "webbanhang_api\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\Controllers\\UserController.cs",
+              "RelativeToolTip": "webbanhang_api\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:21:02.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\appsettings.json",
+              "RelativeDocumentMoniker": "webbanhang_api\\appsettings.json",
+              "ToolTip": "D:\\Workspace\\webbanhang_api\\webbanhang_api\\appsettings.json",
+              "RelativeToolTip": "webbanhang_api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T12:40:13.388Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
